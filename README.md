@@ -1,16 +1,18 @@
-## Hi there 👋
+# Yo! 🎤
 
-<!--
-**Patricia-Colombo/Patricia-Colombo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Patricia-Colombo**, a startup founder.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on personal side projects
+- 🚀 Performance matters
+- 📚 Reading the source is the best documentation
+- ⚡ Fun fact: I write code while drinking coffee
+
+## Tech
+
+`Clojure` `Svelte` `Express` `Lua` `Astro`
+
+---
+
+_Early bird._
